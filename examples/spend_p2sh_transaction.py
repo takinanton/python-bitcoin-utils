@@ -25,7 +25,7 @@ def main():
     # This script spends from a P2SH address containing a P2PK script
     #
 
-    # create transaction input from tx id of UTXO (contained 0.1 tBTC)
+    # create transaction input from tx id of UTXO (contained 0.09 tBTC)
     txin = TxInput(
         "7db363d5a7fabb64ccce154e906588f1936f34481223ea8c1f2c935b0a0c945b", 0
     )
@@ -37,7 +37,7 @@ def main():
     redeem_script = Script([p2pk_pk, "OP_CHECKSIG"])
 
     to_addr = P2pkhAddress("n4bkvTyU1dVdzsrhWBqBw8fEMbHjJvtmJR")
-    txout = TxOutput(to_satoshis(0.09), to_addr.to_script_pub_key())
+    txout = TxOutput(to_satoshis(0.08), to_addr.to_script_pub_key())
 
     # no change address - the remaining 0.01 tBTC will go to miners)
 
